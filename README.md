@@ -1,18 +1,50 @@
 # Security and Networks Lab (With Java in Linux Platform)
 **Programme:** BSc CS with Cy. (II Year / IV Semester)  
+**Academic Year:** 2026–2027  
 **Department of Computer Science and Applications — SCSVMV**
 
-## Student Submission Instructions
-1. Fork this repository and clone your fork:
+---
+
+## Pre-Requisite Environment Setup
+
+1. **Check WSL Version (Run in Windows PowerShell / CMD — must be Version 2):**
+   ```powershell
+   wsl -l -v
+   ```
+   *(If your distro is on Version 1, convert it using `wsl --set-version Ubuntu 2`)*
+
+2. **Verify Java JDK & GitHub CLI Installation (Run in WSL Ubuntu Terminal):**
+   ```bash
+   java -version && javac -version && gh --version
+   ```
+   *(If missing, install them with: `sudo apt update && sudo apt install default-jdk gh -y`)*
+
+3. **Configure Git Identity & GitHub CLI Authentication (One-Time Setup):**
+   ```bash
+   git config --global user.name "Your Name"
+   git config --global user.email "your-email@example.com"
+   gh auth login
+   ```
+
+---
+
+## Student Lab Workflow & Submission Instructions
+
+1. **Fork & Clone This Repository:**
+   Replace `<INSTRUCTOR_USERNAME>/<REPO_NAME>` with the instructor's repository path:
    ```bash
    gh repo fork <INSTRUCTOR_USERNAME>/<REPO_NAME> --clone
+   cd <REPO_NAME>
    ```
-2. Navigate to each exercise folder (`Ex1` to `Ex22`), compile, and run:
+
+2. **Edit, Compile & Execute Each Exercise (`Ex1` to `Ex22`):**
    ```bash
    cd Ex1
+   notepad.exe NetInterfaceInfo.java   # Or use: micro NetInterfaceInfo.java
    javac *.java && java NetInterfaceInfo
    ```
-3. Push your completed code and output logs:
+
+3. **Push Your Completed Code & Outputs to Your Fork:**
    ```bash
    git add .
    git commit -m "Completed Ex 1"
