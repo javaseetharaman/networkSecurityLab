@@ -55,7 +55,7 @@ public class DomainNavLinkChecker {
     }
 
     public static void main(String[] args) throws Exception {
-        String baseUrlString = "https://kanchiuniv.ac.in";
+        String baseUrlString = "https://www.google.com/";
         URL baseUrl = new URL(baseUrlString);
         System.out.println("Fetching homepage from: " + baseUrlString + " ...");
         String htmlBody = fetchHtml(baseUrlString, 5000);
