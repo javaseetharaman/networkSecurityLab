@@ -1,0 +1,11 @@
+*.class
+*.gz
+*.pem
+*.dat
+sample_data.txt
+restored_sample_data.txt
+received_*
+plaintext.txt
+decrypted.txt
+secret_report.txt
+client_secret_report.txt
