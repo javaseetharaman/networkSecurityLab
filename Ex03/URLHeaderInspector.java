@@ -3,7 +3,7 @@ import java.util.*;
 
 public class URLHeaderInspector {
     public static void main(String[] args) throws Exception {
-        URL url = new URL("http://example.com");
+        URL url = new URL("http://google.com");
         System.out.println("=== URL Component Breakdown ===");
         System.out.println("Protocol     : " + url.getProtocol());
         System.out.println("Host         : " + url.getHost());
