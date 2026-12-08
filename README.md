@@ -7,11 +7,12 @@
 
 ## Pre-Requisite Environment Setup
 
-1. **Check WSL Version (Run in Windows PowerShell / CMD — must be Version 2):**
+1. **Check & Set WSL Version to 1 (Run in Windows PowerShell / CMD for direct LAN networking):**
    ```powershell
    wsl -l -v
+   wsl --set-version Ubuntu-22.04 1
    ```
-   *(If your distro is on Version 1, convert it using `wsl --set-version Ubuntu 2`)*
+   *(WSL 1 shares the host Windows network interfaces directly, allowing LAN socket communication and UDP broadcasts without NAT port-forwarding).*
 
 2. **Verify Java JDK & GitHub CLI Installation (Run in WSL Ubuntu Terminal):**
    ```bash
